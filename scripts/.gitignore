@@ -1,0 +1,7 @@
+# Exclude all diagnostic, inspection, and database-mutating scripts by default
+*
+
+# Allow this ignore policy file and approved offline-only verification scripts
+!.gitignore
+!test-fare-calculator.js
+!verify-real-data-suite.js

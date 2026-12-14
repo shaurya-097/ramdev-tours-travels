@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+dist-ssr/
+
+# Environment Variables (Protect credentials)
+.env
+.env.*
+!.env.example
+.env.local
+.env.*.local
+*.local
+
+# Vite Caches
+.vite/
+.vite_cache/
+.vite_cache_admin/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS Files
+.DS_Store
+Thumbs.db
